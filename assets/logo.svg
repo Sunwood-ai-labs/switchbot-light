@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">SwitchBot Light icon</title>
+  <desc id="desc">A flat geometric smart bulb with command sparks.</desc>
+  <rect width="256" height="256" rx="56" fill="#101820"/>
+  <path d="M128 32c-43.6 0-79 35.4-79 79 0 27.3 14 52.4 36.6 66.8 7.4 4.7 12.4 12.4 13.6 21.1h57.6c1.2-8.7 6.2-16.4 13.6-21.1C193 163.4 207 138.3 207 111c0-43.6-35.4-79-79-79Z" fill="#F9C846"/>
+  <path d="M88 112c0-22.1 17.9-40 40-40s40 17.9 40 40" fill="none" stroke="#101820" stroke-linecap="round" stroke-width="16"/>
+  <path d="M99 202h58v14c0 8.8-7.2 16-16 16h-26c-8.8 0-16-7.2-16-16v-14Z" fill="#F4F7FB"/>
+  <path d="M99 202h58M104 218h48" fill="none" stroke="#101820" stroke-linecap="round" stroke-width="10"/>
+  <path d="M34 92h24M198 92h24M55 44l17 17M184 61l17-17" fill="none" stroke="#59D6C4" stroke-linecap="round" stroke-width="14"/>
+  <circle cx="60" cy="150" r="10" fill="#FF6B6B"/>
+  <circle cx="196" cy="150" r="10" fill="#7C8CFF"/>
+</svg>

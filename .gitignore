@@ -7,3 +7,6 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+docs/node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
