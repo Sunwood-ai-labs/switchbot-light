@@ -1,0 +1,4 @@
+interface:
+  display_name: "SwitchBot Light"
+  short_description: "Control SwitchBot smart lights from Codex"
+  default_prompt: "Use $switchbot-light to list my SwitchBot lights and turn them on."
